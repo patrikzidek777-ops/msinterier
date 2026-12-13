@@ -5,12 +5,6 @@ import tailwindcss from "@tailwindcss/vite"
 
 export default defineConfig({
   base: "/msinterier/",
-  css: {
-  transformer: "postcss",
-},
-build: {
-  cssMinify: "esbuild",
-},
   clearScreen: false,
   resolve: {
     alias: {
